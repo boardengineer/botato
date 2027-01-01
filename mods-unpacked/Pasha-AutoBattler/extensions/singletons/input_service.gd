@@ -7,7 +7,6 @@ extends "res://singletons/input_service.gd"
 
 
 func _input(event: InputEvent) -> void:
-	._input(event)
 	if _only_p1_is_human():
 		Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
 
@@ -16,7 +15,6 @@ func _input(event: InputEvent) -> void:
 # after F1, or while cycling slots with the keyboard). Re-assert visibility every
 # frame while a lone human is commanding an all-bot team, so it never vanishes.
 func _process(delta: float) -> void:
-	._process(delta)
 	if _only_p1_is_human() and Input.get_mouse_mode() == Input.MOUSE_MODE_HIDDEN:
 		Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
 

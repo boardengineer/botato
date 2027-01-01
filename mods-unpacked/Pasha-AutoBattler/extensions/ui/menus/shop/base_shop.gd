@@ -23,7 +23,6 @@ var _focus_outline = null
 var _prev_ban_cur = -1   # last slot whose ban buttons were restored on TAB focus change
 
 func _ready() -> void:
-	._ready()
 	Coop.keep_mouse_enabled()
 	if Coop.only_p1_is_human():
 		# Start each shop on the human's own panel; TAB cycles to a bot's shop.
@@ -120,7 +119,6 @@ func _input(event: InputEvent) -> void:
 				_shop_ban_release(bpi)
 				get_tree().set_input_as_handled()
 				return
-	._input(event)
 	if not Coop.only_p1_is_human():
 		# Plain solo: nothing more to do -- 'e' locking is handled by the scene's own native
 		# path (this wrapper steps aside for ui_select above), and the FocusEmulator is held

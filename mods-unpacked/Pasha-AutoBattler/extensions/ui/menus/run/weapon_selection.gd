@@ -17,7 +17,6 @@ var _active_outline = null
 
 
 func _ready() -> void:
-	._ready()
 	_active_outline = Coop.make_outline()
 	add_child(_active_outline)
 	Coop.enable_mouse_grid(self, RunData.is_coop_run)
@@ -26,13 +25,11 @@ func _ready() -> void:
 
 
 func _input(event: InputEvent) -> void:
-	._input(event)
 	if Coop.try_panel_click(self, event):
 		get_tree().set_input_as_handled()
 
 
 func _process(delta: float) -> void:
-	._process(delta)
 	Coop.update_outline(self, _active_outline)
 	if RunData.is_coop_run and not _all_selected():
 		CoopService.listening_for_inputs = true

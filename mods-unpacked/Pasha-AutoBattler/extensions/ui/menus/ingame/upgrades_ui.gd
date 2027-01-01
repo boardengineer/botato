@@ -20,7 +20,6 @@ var _focus_outline = null
 
 
 func _ready() -> void:
-	._ready()
 	if Coop.only_p1_is_human():
 		# Start on the human's own options; TAB cycles to a still-choosing bot.
 		CoopService.current_player_index = 0

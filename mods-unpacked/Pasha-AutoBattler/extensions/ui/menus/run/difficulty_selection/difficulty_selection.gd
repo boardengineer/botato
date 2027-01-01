@@ -9,7 +9,6 @@ const Coop = preload("res://mods-unpacked/Pasha-AutoBattler/extensions/ui/menus/
 
 
 func _ready() -> void:
-	._ready()
 	Coop.enable_mouse_grid(self, RunData.is_coop_run)
 	Coop.keep_mouse_enabled()
 	# Character select leaves current_player_index wherever the F1 bot-add cycling
@@ -20,7 +19,6 @@ func _ready() -> void:
 
 
 func _process(delta: float) -> void:
-	._process(delta)
 	Coop.keep_mouse_enabled()
 
 
