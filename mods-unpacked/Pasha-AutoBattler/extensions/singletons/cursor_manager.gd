@@ -10,7 +10,6 @@ extends "res://singletons/cursor_manager.gd"
 func _process(delta) -> void:
 	if _only_p1_is_human() and Input.get_mouse_mode() == Input.MOUSE_MODE_HIDDEN:
 		Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
-	._process(delta)
 
 
 # True when 2+ players are connected, player 1 (slot 0) is a human, and every

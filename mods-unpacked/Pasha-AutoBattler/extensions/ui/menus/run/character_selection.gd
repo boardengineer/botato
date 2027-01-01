@@ -12,7 +12,6 @@ var _panel_toggles: Array = []   # one AUTO-SHOP CheckButton per panel/slot
 
 
 func _ready() -> void:
-	._ready()
 	_active_outline = Coop.make_outline()
 	add_child(_active_outline)
 	_build_panel_toggles()
@@ -22,14 +21,12 @@ func _ready() -> void:
 
 
 func _input(event: InputEvent) -> void:
-	._input(event)
 	# Select the player whose panel was clicked, but do NOT consume the event -- the
 	# panel now hosts an AUTO-SHOP CheckButton that must still receive the click.
 	Coop.try_panel_click(self, event)
 
 
 func _process(delta: float) -> void:
-	._process(delta)
 	Coop.update_outline(self, _active_outline)
 
 
